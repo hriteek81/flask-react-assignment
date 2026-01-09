@@ -55,7 +55,7 @@ function App() {
 
   return (
     <div style={{ padding: "30px", fontFamily: "Arial" }}>
-      <h2>Task Manager</h2>
+      <h2>Task Manager (Frontend)</h2>
 
       <input
         value={title}
